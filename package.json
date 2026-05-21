@@ -13,7 +13,7 @@
     "@midudev/tailwind-animations": "^0.0.7",
     "ai": "^4.1.35",
     "lodash": "^4.17.21",
-    "next": "^14.2.24",
+    "next": "14.2.35",
     "openai": "^4.84.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
